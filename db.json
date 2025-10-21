@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Wprowadzenie do JSON Server",
+      "body": "To jest pierwszy post pobrany z Twojego własnego API. Zawiera niestandardowe pola, takie jak ocena i listę komentarzy.",
+      "userId": 101,
+      "rating": 5,
+      "comments": [
+        { "id": 10, "text": "Świetny post, bardzo pomocny!", "postId": 1 },
+        { "id": 11, "text": "Zrozumiałem, jak działa my-json-server.", "postId": 1 }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Drugi Post o Fetch API",
+      "body": "Testowanie, jak klient JavaScript obsługuje niestandardowe dane z obiektu postów.",
+      "userId": 102,
+      "rating": 4,
+      "comments": [
+        { "id": 12, "text": "Dobrze wytłumaczone.", "postId": 2 }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Post bez komentarzy i ocen",
+      "body": "Ten post ma minimalistyczną strukturę dla sprawdzenia obsługi brakujących pól w aplikacji.",
+      "userId": 103
+    }
+  ],
+  "comments": [
+    { "id": 10, "text": "Świetny post, bardzo pomocny!", "postId": 1 },
+    { "id": 11, "text": "Zrozumiałem, jak działa my-json-server.", "postId": 1 },
+    { "id": 12, "text": "Dobrze wytłumaczone.", "postId": 2 },
+    { "id": 13, "text": "Ten komentarz jest osobnym zasobem.", "postId": 3 }
+  ],
+  "profile": {
+    "name": "trak2025zz"
+  }
+}
