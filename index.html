@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JSON API Client</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <div>
+    <button id="example">WŁASNE API</button>
+    <button id="cw1">WSZYSTKIE POSTY</button>
+    <button id="cw2">POJEDYNCZY POST</button>
+    <button id="cw3">UTWÓRZ NOWY POST</button>
+  </div>
+  <div id="answer" class="content-area">
+    <p>Kliknij na przycisk "WŁASNE API", aby pobrać dane z Twojego JSON serwera.</p>
+  </div>
+
+  <div id="loading-overlay">
+    <div id="loading-box">
+      <h1>Loading...</h1>
+      <div class="spinner"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
